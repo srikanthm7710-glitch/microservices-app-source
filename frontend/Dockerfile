@@ -10,7 +10,7 @@ ENV VITE_APP_VERSION=$APP_VERSION
 RUN npm run build
 
 # ---- Stage 2: serve the static files with nginx (runs as non-root on port 8080) ----
-FROM nginxinc/nginx-unprivileged:1.27-alpine
+FROM nginxinc/nginx-unprivileged:1.30-alpine
 COPY nginx.conf /etc/nginx/templates/default.conf.template
 COPY --from=build /app/dist /usr/share/nginx/html
 # Where /api calls are forwarded. Overridden in Kubernetes by the ConfigMap.
