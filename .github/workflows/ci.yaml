@@ -157,8 +157,8 @@ jobs:
             echo "Tags already up to date."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Srikanth"
+          git config user.email "srikanthm7710@gmail.com"
           git commit -am "deploy: store ${GITHUB_SHA::7} from ${{ github.repository }}"
           # Retry in case another run pushed first.
           for attempt in 1 2 3; do
