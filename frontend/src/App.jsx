@@ -87,7 +87,7 @@ export default function App() {
     <div className="page">
       <header className="topbar">
         <div>
-          <h1>GitOps Store</h1>
+          <h1>GitOps Store — live on AWS</h1>
           <p className="muted">A small MERN shop running on Kubernetes</p>
         </div>
         <div className="status">
